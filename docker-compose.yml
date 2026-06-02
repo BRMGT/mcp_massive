@@ -5,6 +5,7 @@ services:
       - .:/app
     container_name: mcp_massive_server
     environment:
+      - TZ=America/New_York
       - MASSIVE_API_KEY=${MASSIVE_API_KEY}
     stdin_open: true
     tty: true
